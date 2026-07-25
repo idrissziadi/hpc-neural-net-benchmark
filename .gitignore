@@ -1,0 +1,12 @@
+# Compiled binaries (built via run.sh / run_pthreads.sh / run_cuda.sh / optimization.sh / test_cuda.sh)
+nn_cuda
+optimization
+test_cuda
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor/OS
+.vscode/
+.DS_Store
